@@ -1,0 +1,41 @@
+server:
+  port: 8487
+    
+    
+spring:
+  application:
+    name: Drivz-ApiGateway
+
+# configuration for automatically handle all the response by using service-name
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+
+# for handling manual response configuration -- handle by java based configuration
+#      routes:
+#        - id: drivz-locationService
+#          uri: lb:// drivz-locationService
+#          predicates:
+#            - Path=/api/**
+#          filters:
+#            - AuthenticationFilter
+
+#              
+#jwt:
+#  public-key: classpath:keys/public.pem
+
+# Eureka Discovery client configuration
+eureka:
+  instance:
+    prefer-ip-address: true
+  client:
+    fetch-registry: true
+    register-with-eureka: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+      
+jwt-secret: "laksjd;fkajsd;klfjas;kdljfa;klsjdf;askjdf;akjsd;flkjaskd;fja;skdfj;kalsdjfkajsdklfjaklsjdf;laskjf;lk"
+jwt-expiry: 3600
+cookies-expiry: 3600

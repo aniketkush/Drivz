@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Drivz-ApiGateway" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Drivz-AuthService" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Drivz-BookingService" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Drivz-CommonLibrary" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Drivz-LocationService" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Drivz-ReviewService" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Drivz-ServiceRegistry" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Drivz-SocketServer" vcs="Git" />
+  </component>
+</project>

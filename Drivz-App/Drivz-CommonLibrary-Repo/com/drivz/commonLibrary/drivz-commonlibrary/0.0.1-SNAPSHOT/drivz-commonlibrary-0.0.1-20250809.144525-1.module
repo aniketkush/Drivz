@@ -1,0 +1,84 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.drivz.commonLibrary",
+    "module": "drivz-commonlibrary",
+    "version": "0.0.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "drivz-commonlibrary-0.0.1-SNAPSHOT-plain.jar",
+          "url": "drivz-commonlibrary-0.0.1-SNAPSHOT-plain.jar",
+          "size": 15359,
+          "sha512": "3e73b2d1c9099964969913e5d6a5fb5fb7ecf62459f60bd7f698d8ca2fe911d18c0eb335a2e1d95ba60817319c93cf3180772240fa6f8e8d96ac6ff10dac7f6e",
+          "sha256": "0df24f0911850eee6368f961a7f7570024ac5db095ede1bc51d378e6b45b6921",
+          "sha1": "4f38941a567188c94b18200910e4a783b22a7c93",
+          "md5": "af59e2ee9b6b620b908d5cb22270a783"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 22,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-data-jpa"
+        },
+        {
+          "group": "org.flywaydb",
+          "module": "flyway-core",
+          "version": {
+            "requires": "10.10.0"
+          }
+        },
+        {
+          "group": "org.flywaydb",
+          "module": "flyway-mysql",
+          "version": {
+            "requires": "10.10.0"
+          }
+        },
+        {
+          "group": "com.mysql",
+          "module": "mysql-connector-j"
+        }
+      ],
+      "files": [
+        {
+          "name": "drivz-commonlibrary-0.0.1-SNAPSHOT-plain.jar",
+          "url": "drivz-commonlibrary-0.0.1-SNAPSHOT-plain.jar",
+          "size": 15359,
+          "sha512": "3e73b2d1c9099964969913e5d6a5fb5fb7ecf62459f60bd7f698d8ca2fe911d18c0eb335a2e1d95ba60817319c93cf3180772240fa6f8e8d96ac6ff10dac7f6e",
+          "sha256": "0df24f0911850eee6368f961a7f7570024ac5db095ede1bc51d378e6b45b6921",
+          "sha1": "4f38941a567188c94b18200910e4a783b22a7c93",
+          "md5": "af59e2ee9b6b620b908d5cb22270a783"
+        }
+      ]
+    }
+  ]
+}

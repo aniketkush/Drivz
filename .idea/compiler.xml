@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.38/57f8f5e02e92a30fd21b80cbd426a4172b5f8e29/lombok-1.18.38.jar" />
+        </processorPath>
+        <module name="Drivz-SocketServer.main" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Drivz-CommonLibrary" target="21" />
+      <module name="drivz-commonlibrary" target="1.5" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Drivz-ApiGateway" options="-parameters" />
+      <module name="Drivz-ApiGateway.main" options="-parameters" />
+      <module name="Drivz-ApiGateway.test" options="-parameters" />
+      <module name="Drivz-AuthService" options="-parameters" />
+      <module name="Drivz-AuthService.main" options="-parameters" />
+      <module name="Drivz-AuthService.test" options="-parameters" />
+      <module name="Drivz-BookingService" options="-parameters" />
+      <module name="Drivz-BookingService.main" options="-parameters" />
+      <module name="Drivz-BookingService.test" options="-parameters" />
+      <module name="Drivz-CommonLibrary" options="-parameters" />
+      <module name="Drivz-CommonLibrary.main" options="-parameters" />
+      <module name="Drivz-CommonLibrary.test" options="-parameters" />
+      <module name="Drivz-LocationService" options="-parameters" />
+      <module name="Drivz-LocationService.main" options="-parameters" />
+      <module name="Drivz-LocationService.test" options="-parameters" />
+      <module name="Drivz-ReviewService" options="-parameters" />
+      <module name="Drivz-ReviewService.main" options="-parameters" />
+      <module name="Drivz-ReviewService.test" options="-parameters" />
+      <module name="Drivz-ServiceRegistry" options="-parameters" />
+      <module name="Drivz-ServiceRegistry.main" options="-parameters" />
+      <module name="Drivz-ServiceRegistry.test" options="-parameters" />
+      <module name="Drivz-SocketServer" options="-parameters" />
+      <module name="Drivz-SocketServer.main" options="-parameters" />
+      <module name="Drivz-SocketServer.test" options="-parameters" />
+    </option>
+  </component>
+</project>

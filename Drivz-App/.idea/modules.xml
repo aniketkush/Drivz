@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Drivz-AuthService.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Drivz-AuthService.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Drivz-BookingService.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Drivz-BookingService.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Drivz-CommonLibrary.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Drivz-CommonLibrary.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Drivz-LocationService.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Drivz-LocationService.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Drivz-ReviewService.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Drivz-ReviewService.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Drivz-SocketServer.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Drivz-SocketServer.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/RiderApp.iml" filepath="$PROJECT_DIR$/.idea/RiderApp.iml" />
+    </modules>
+  </component>
+</project>
